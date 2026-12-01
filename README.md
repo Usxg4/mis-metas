@@ -1,35 +1,52 @@
-# 🎯 Mis Metas y Objetivos
+# Mis metas y objetivos
 
 > *"Las metas son la brújula que guía nuestro desarrollo personal y profesional."*
 
----
-
-## 📌 Introducción
-
-Las metas son objetivos estratégicos que deseamos alcanzar en un período de tiempo determinado. En mi caso, se enfocan en potenciar el desarrollo de habilidades, el crecimiento técnico en programación y la construcción de un perfil profesional sólido en el área del software.
+Plan de crecimiento personal y profesional como estudiante de **Análisis y Desarrollo de
+Software (ADSO)** en el SENA, con enfoque en desarrollo backend y bases de datos.
 
 ---
 
-## 🚀 Metas a Corto Plazo
+## Contenido
 
-* 💻 **Nuevos Lenguajes:** Aprender un nuevo lenguaje de programación y dominar sus bases.
-* 📈 **Constante Mejora:** Profundizar y perfeccionar las tecnologías que domino actualmente.
-* 🎓 **Título Técnico:** Concluir exitosamente la tecnología en **Análisis y Desarrollo de Software (ADSO)** en el SENA.
-* 🛠️ **Proyecto Integrador:** Finalizar un proyecto personal de software aplicando los conocimientos adquiridos.
-* 🌐 **Inglés Técnico:** Fortalecer el dominio del idioma inglés enfocado en el sector de la tecnología.
-
----
-
-## 🏔️ Metas a Largo Plazo
-
-* 💼 **Inserción Laboral:** Conseguir un empleo en el área de desarrollo de software con una excelente remuneración.
-* 📚 **Educación Continua:** Mantener una mentalidad de aprendizaje permanente e innovación tecnológica.
-* 🎓 **Grado Profesional:** Empezar y Culminar la **Ingeniería de Sistemas** o **Ingeniería en Desarrollo de Software**.
-* 🚗 **Patrimonio Personal:** Adquirir mi propio vehículo (moto y carro) y vivienda propia.
-* 👨‍👩‍👧‍👦 **Impacto Familiar:** Apoyar económicamente a mi familia para brindarles una mejor calidad de vida.
+| Documento | Qué encontrarás |
+| --- | --- |
+| [Metas a corto plazo](metas-corto-plazo.md) | Objetivos para 2026 – 2027: formación, stack y primera experiencia. |
+| [Metas a mediano plazo](metas-mediano-plazo.md) | Objetivos para 2027 – 2029: empleo, inglés e ingeniería. |
+| [Metas a largo plazo](metas-largo-plazo.md) | Objetivos para 2029 – 2032: crecimiento profesional y estabilidad. |
+| [Plan de acción](plan-de-accion.md) | Rutina semanal, revisión mensual y seguimiento. |
 
 ---
 
-## 💡 Reflexión Final
+## Tablero de avance
 
-Establecer metas claras es fundamental para trazar una ruta de éxito. Definir objetivos alcanzables y trabajar día a día con disciplina nos acerca progresivamente a alcanzar nuestro máximo potencial.
+| Meta | Horizonte | Estado |
+| --- | --- | --- |
+| Finalizar ADSO en el SENA | Corto plazo | En curso |
+| Fortalecer Java, Spring Boot y PostgreSQL | Corto plazo | En práctica |
+| Publicar el portafolio profesional | Corto plazo | En curso |
+| Conseguir la primera experiencia laboral | Corto plazo | Pendiente |
+| Ingresar a ingeniería | Mediano plazo | Pendiente |
+| Certificación técnica | Mediano plazo | Pendiente |
+| Culminar la ingeniería | Largo plazo | Pendiente |
+
+---
+
+## Enfoque actual
+
+- Profundizar en **Java y Spring Boot** para construir APIs REST bien documentadas.
+- Practicar **PostgreSQL**: modelado, consultas y persistencia.
+- Mejorar el **inglés técnico** para leer documentación y trabajar en equipo.
+- Mantener un **portafolio** con proyectos terminados y repositorios ordenados.
+
+---
+
+## Reflexión
+
+Establecer metas claras permite trazar una ruta y medir el avance. La clave no está en
+tener muchos objetivos, sino en elegir pocos, definirlos con evidencia y trabajar en ellos
+con constancia, revisándolos cada mes.
+
+---
+
+*Documentado por [Usxg4](https://github.com/Usxg4).*
